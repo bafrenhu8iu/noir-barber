@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIR BARBER — Искусство мужского стиля</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="#" class="logo">NOIR<span>.</span></a>
+
+    <nav>
+        <a href="#services">Услуги</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a href="#contacts" class="header-button">ЗАПИСАТЬСЯ</a>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p class="subtitle">EST. 2020 — BARBER CULTURE</p>
+
+            <h1>
+                ИСКУССТВО<br>
+                <span>МУЖСКОГО</span><br>
+                СТИЛЯ.
+            </h1>
+
+            <p class="description">
+                Не просто стрижка. Это характер, уверенность
+                и внимание к каждой детали.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#contacts" class="main-button">ЗАПИСАТЬСЯ НА СТРИЖКУ</a>
+                <a href="#services" class="secondary-button">НАШИ УСЛУГИ ↓</a>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>ПРЕМИАЛЬНЫЙ БАРБЕРШОП</span>
+            <span>КАЧЕСТВО В КАЖДОЙ ДЕТАЛИ</span>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <p class="section-label">ЧТО МЫ ПРЕДЛАГАЕМ</p>
+        <h2>НАШИ УСЛУГИ</h2>
+
+        <div class="service-grid">
+            <article class="service-card">
+                <span>01</span>
+                <h3>МУЖСКАЯ СТРИЖКА</h3>
+                <p>Индивидуальный подход к твоему стилю.</p>
+                <strong>от 1 500 ₽</strong>
+            </article>
+
+            <article class="service-card">
+                <span>02</span>
+                <h3>МОДЕЛИРОВАНИЕ БОРОДЫ</h3>
+                <p>Чёткие линии и идеальная форма.</p>
+                <strong>от 900 ₽</strong>
+            </article>
+
+            <article class="service-card">
+                <span>03</span>
+                <h3>КОМПЛЕКС</h3>
+                <p>Полное обновление твоего образа.</p>
+                <strong>от 2 200 ₽</strong>
+            </article>
+        </div>
+    </section>
+
+   <section id="about" class="about">
+    <div class="about-content">
+        <p class="section-label">01 — НАША ФИЛОСОФИЯ</p>
+
+        <h2>
+            МЫ НЕ ПРОСТО<br>
+            СТРИЖЁМ.<br>
+            <span>МЫ СОЗДАЁМ СТИЛЬ.</span>
+        </h2>
+
+        <p class="about-description">
+            NOIR — пространство мужской эстетики.
+            Здесь каждая деталь имеет значение:
+            от первого движения мастера до финального образа.
+        </p>
+
+        <div class="about-features">
+            <div>
+                <strong>01</strong>
+                <span>ОПЫТНЫЕ МАСТЕРА</span>
+            </div>
+
+            <div>
+                <strong>02</strong>
+                <span>ИНДИВИДУАЛЬНЫЙ ПОДХОД</span>
+            </div>
+
+            <div>
+                <strong>03</strong>
+                <span>ВНИМАНИЕ К ДЕТАЛЯМ</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-decoration">
+        <span>NOIR</span>
+        <p>EST. 2020</p>
+    </div>
+</section>
+
+   <section id="contacts" class="contacts">
+    <div class="contacts-info">
+        <p class="section-label">02 — ЗАПИСЬ</p>
+        <h2>ТВОЙ НОВЫЙ<br><span>ОБРАЗ НАЧИНАЕТСЯ ЗДЕСЬ.</span></h2>
+        <p>Оставь заявку, и мы свяжемся с тобой для подтверждения записи.</p>
+
+        <div class="contact-details">
+            <p>ТЕЛЕФОН</p>
+            <a href="tel:+79990000000">+7 (999) 000-00-00</a>
+
+            <p>АДРЕС</p>
+            <span>Москва, ул. Примерная, 10</span>
+        </div>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+        <label for="clientName">ТВОЁ ИМЯ</label>
+        <input type="text" id="clientName" placeholder="Например, Александр" required>
+
+        <label for="clientPhone">ТЕЛЕФОН</label>
+        <input type="tel" id="clientPhone" placeholder="+7 (999) 000-00-00" required>
+
+        <label for="serviceType">ВЫБЕРИ УСЛУГУ</label>
+        <select id="serviceType" required>
+            <option value="">Выбрать услугу</option>
+            <option>Мужская стрижка</option>
+            <option>Моделирование бороды</option>
+            <option>Комплекс</option>
+        </select>
+
+        <button type="submit">ОСТАВИТЬ ЗАЯВКУ ↗</button>
+        <p id="formMessage"></p>
+    </form>
+</section>
+    </section>
+</main>
+
+<footer>
+    <a href="#" class="logo">NOIR<span>.</span></a>
+    <p>© 2026 NOIR BARBER. ALL RIGHTS RESERVED.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
